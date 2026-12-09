@@ -225,8 +225,8 @@ class OverlayService : Service() {
             PixelFormat.TRANSLUCENT
         ).apply {
             gravity = Gravity.TOP or Gravity.START
-            x = (lp.x + lp.width / 2 - dp(120f)).coerceIn(0, max(0, point.x - dp(245f).toInt()))
-            y = (lp.y - dp(145f)).coerceAtLeast(dp(24f).toInt())
+            x = (lp.x + lp.width / 2 - dp(120f).toInt()).coerceIn(0, max(0, point.x - dp(245f).toInt()))
+            y = (lp.y - dp(145f).toInt()).coerceAtLeast(dp(24f).toInt())
         }
         box.setOnClickListener { cardView?.let { runCatching { wm.removeView(it) } }; cardView = null }
         cardView = box
