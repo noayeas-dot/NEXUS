@@ -70,7 +70,7 @@ class OverlayService : Service() {
     private val prefsListener =
         SharedPreferences.OnSharedPreferenceChangeListener { _, _ -> applySettings() }
 
-    private val frameCallback = Choreographer.FrameCallback { frameTimeNanos ->
+    private val frameCallback: Choreographer.FrameCallback = Choreographer.FrameCallback { frameTimeNanos ->
         step(frameTimeNanos)
         Choreographer.getInstance().postFrameCallback(frameCallback)
     }
